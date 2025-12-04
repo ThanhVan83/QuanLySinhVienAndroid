@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#AFC3E8"
+    android:padding="24dp">
+
+    <!-- CARD bo góc -->
+    <LinearLayout
+        android:orientation="vertical"
+        android:padding="24dp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:elevation="4dp"
+        android:gravity="center_horizontal"
+        android:layout_margin="20dp"
+        android:layout_centerInParent="true"
+        android:clipToPadding="false"
+        android:clipChildren="false"
+        android:background="@drawable/bg_card">
+
+        <!-- Title -->
+        <TextView
+            android:text="Register"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            android:textColor="#FFFFFF"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="20dp"/>
+
+        <!-- Avatar / Icon trung tâm -->
+        <ImageView
+            android:src="@android:drawable/ic_menu_gallery"
+            android:layout_width="120dp"
+            android:layout_height="120dp"
+            android:layout_marginBottom="24dp"
+            android:contentDescription="icon" />
+
+        <!-- Username -->
+        <EditText
+            android:id="@+id/edtNewUsername"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:paddingStart="50dp"
+            android:background="@drawable/bg_input"
+            android:hint="Username"
+            android:drawableStart="@android:drawable/ic_menu_edit"
+            android:drawablePadding="12dp"
+            android:textColor="#FFFFFF"
+            android:textColorHint="#E6E6E6"
+            android:layout_marginTop="8dp" />
+
+        <!-- Password -->
+        <EditText
+            android:id="@+id/edtNewPassword"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:paddingStart="50dp"
+            android:background="@drawable/bg_input"
+            android:hint="Password"
+            android:inputType="textPassword"
+            android:drawableStart="@android:drawable/ic_lock_lock"
+            android:drawablePadding="12dp"
+            android:textColor="#FFFFFF"
+            android:textColorHint="#E6E6E6"
+            android:layout_marginTop="14dp"/>
+
+        <!-- Confirm Password -->
+        <EditText
+            android:id="@+id/edtConfirmPassword"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:paddingStart="50dp"
+            android:background="@drawable/bg_input"
+            android:hint="Confirm Password"
+            android:inputType="textPassword"
+            android:drawableStart="@android:drawable/ic_lock_lock"
+            android:drawablePadding="12dp"
+            android:textColor="#FFFFFF"
+            android:textColorHint="#E6E6E6"
+            android:layout_marginTop="14dp"/>
+
+        <!-- Button Register -->
+        <Button
+            android:id="@+id/btnRegister"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:background="@drawable/bg_button"
+            android:text="REGISTER"
+            android:textStyle="bold"
+            android:textColor="#FFFFFF"
+            android:layout_marginTop="20dp"/>
+
+    </LinearLayout>
+
+</RelativeLayout>
